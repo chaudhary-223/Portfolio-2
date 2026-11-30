@@ -74,7 +74,7 @@ const Experience = () => {
                 
                 <div className="flex items-center gap-2 text-sm">
                   <span className="text-muted-foreground">CGPA:</span>
-                  <span className="font-mono font-bold text-white bg-white/10 px-2 py-1 rounded">7.28</span>
+                  <span className="font-mono font-bold text-white bg-white/10 px-2 py-1 rounded">7.40</span>
                 </div>
               </div>
             </div>
